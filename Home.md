@@ -1,0 +1,4 @@
+# CalUber
+CalUber is a ride sharing app that intends to link Calvin students together in order to streamline the process of finding a ride. Rides can be to various destinations in the Grand Rapids area and large cities in surrounding states. Unlike Uber or Lyft, this app is Calvin specific and gives students a cheaper option of carpooling with Calvin students.
+ 
+We know there is a demand for a ride because the Free and For Sale Facebook page has clutter related to finding a ride, especially around holiday times and this app would remove the clutter and make it easier to connect with drivers. This app brings both drivers and passengers together one platform to make communication quick and easy.
